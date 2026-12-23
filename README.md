@@ -1,63 +1,39 @@
-# Kijin Lee · 이기진
-### Junior Developer · Web & Mobile
+# 이기진 · Kijin Lee
 
-사용자의 불편을 구체적인 요구사항으로 정리하고, AI와 함께 제품을 만들며 실제 사용 피드백으로 개선하는 신입 개발자입니다.
-호주에서 12년, 중국에서 5년 생활했고, 호주 IT 학사와 1개월 개발 인턴십 경험이 있습니다.
+**주니어 Python 백엔드 개발자 · Junior Python backend developer**  
+Django · FastAPI · PostgreSQL · TypeScript · React
 
-I am a career-changing junior developer building web and mobile products with AI assistance. My focus is turning user problems into clear requirements, reviewing alternatives, and following through on real-device feedback.
+[한국어 포트폴리오](https://kenjustdoit.com/#/work) · [Portfolio in English](https://kenjustdoit.com/en/#/work) · [Email](mailto:kenjustdoitkr@gmail.com)
 
-**Open to junior web / mobile development opportunities.**  
-[Email](mailto:kenjustdoitkr@gmail.com) · [OzKoStage — live product](https://ozkostage.com/)
+시드니에서 한인극단 배우로 무대에 섰습니다. 지금은 관객이 공연과 오디션을 찾고 극단이 정보를 관리하는 [OzKoStage](https://ozkostage.com/)를 만듭니다. 팀 프로젝트와 인턴십에서는 번역 요청을 처리하고 같은 사건을 다룬 기사를 묶는 Python 백엔드 작업에 참여했습니다.
 
-## Start here — public code
+I used to perform with a Korean theatre company in Sydney. Today I work on [OzKoStage](https://ozkostage.com/), where audiences can find shows and theatre groups can manage their listings. My Python experience includes translation services for a team project and news classification during an internship.
 
-| Project | Context | What to review |
-| --- | --- | --- |
-| [OzKoStage](https://github.com/ken-do-it/ozkostage-portfolio) | 2026 · Personal web / PWA | Live theatre platform. Review mobile navigation decisions, route structure and database permissions in the curated source snapshot. |
-| [Small Steps](https://github.com/ken-do-it/small-steps-portfolio) | 2026 · Personal Flutter app | Review schedule-versus-mission decisions, duplicate-item fixes and the account/calendar integration boundary. |
-| [Law News](https://github.com/ken-do-it/law_news_c_v2) | 2026 · One-month internship project | Django REST + React pipeline for collecting news, grouping related cases and presenting AI analysis. My work included article-grouping improvements and Recharts visualization. |
-| [TripKo](https://github.com/ken-do-it/final_repo_like_lion) | 2025–2026 · Team project / fork | Travel platform for visitors to Korea. My contribution focused on translation and development/build workflow improvements. The repository also contains teammates' work. |
-| [ArtLion](https://github.com/ken-do-it/1team-project-FE) | 2025 · Team frontend / fork | My frontend contribution included the music experience: a shared audio player and MP3 cover extraction. |
+## 대표 작업 · Selected work
 
-These are selected projects with activity within the last two years as of September 2026. Team repositories are shown with their collaboration context.
+| 프로젝트 · Project | 맡은 일과 코드 · My contribution and code |
+| --- | --- |
+| [TripKo](https://github.com/ken-do-it/final_repo_like_lion) · 6인 팀 / Team of six | 쇼츠 번역을 언어별로 묶어 병렬 처리했습니다. [Django 배치 처리](https://github.com/ken-do-it/final_repo_like_lion/blob/main/django_app/contents/services/translation_service.py#L329-L415)에서 캐시 확인과 실패 처리를 볼 수 있습니다. <br> I worked on video translation. Follow the code from cache lookup to concurrent batches and fallback. |
+| [법률 뉴스 분석 · LawNGood](https://github.com/ken-do-it/law_news_c_v2) · 인턴십 / Internship | 기사 그룹화와 분석 차트를 개선했습니다. [사건 매칭](https://github.com/ken-do-it/law_news_c_v2/blob/main/backend/analyses/tasks.py#L354)과 [차트](https://github.com/ken-do-it/law_news_c_v2/blob/main/frontend/src/pages/Dashboard.tsx#L465-L506)를 확인할 수 있습니다. <br> I helped improve how related articles are grouped and how reviewers see the results in React. |
+| [OzKoStage](https://github.com/ken-do-it/ozkostage-portfolio) · 개인 / Personal | 모바일 메뉴의 우선순위를 정하고 미리보기에서 동작을 확인했습니다. [메뉴 구현](https://github.com/ken-do-it/ozkostage-portfolio/blob/main/src/components/layout/MobileNavigation.tsx#L28)과 [멤버 검색](https://github.com/ken-do-it/ozkostage-portfolio/blob/main/src/app/api/company/members/route.ts#L75-L100)을 공개했습니다. <br> I defined the mobile navigation flow and reviewed the preview. The public snapshot also shows how member search works. |
 
-## Recent personal products · 2026
+## 다른 작업 · More projects
 
-| Product | User problem and a concrete decision | Stack / access |
-| --- | --- | --- |
-| **[OzKoStage](https://ozkostage.com/)** | Help people discover Korean theatre in Australia. I identified mobile navigation problems, requested a preview before release, and reported layout regressions for correction. | Next.js, React, TypeScript, Supabase · Live web / PWA; [public portfolio source](https://github.com/ken-do-it/ozkostage-portfolio) |
-| **Small Steps** | Keep everyday calendar events from automatically becoming growth goals. I defined the distinction between schedules and missions, with optional conversion. I also reported duplicate items and verified the corrected Android build. | Flutter / Dart · Android closed testing; [public portfolio source](https://github.com/ken-do-it/small-steps-portfolio) |
-| **Pickforme · 픽포미** | Help users decide what to eat. I followed up on a Toss review rejection concerning test advertisements and requested that release artifacts use the production configuration. | React, TypeScript, Apps in Toss; Next.js API · Source private |
-| **Diceword · 다이스워드** | A small daily dice-and-message experience. I tested the Toss app experience and reported differences between test and release advertising behavior. | React, TypeScript, Apps in Toss · Source private |
+- [Small Steps](https://github.com/ken-do-it/small-steps-portfolio) · Flutter / Dart. 캘린더 일정을 사용자가 선택한 경우에만 미션으로 전환합니다. I designed the opt-in flow and checked a sync fix on Android.
+- [ArtLion](https://github.com/ken-do-it/1team-project-FE) · React / TypeScript. 팀에서 공유 플레이어와 MP3 커버 추출을 맡았습니다. I worked on the shared audio player and embedded cover art.
+- [Evidence Council](https://github.com/ken-do-it/evidence-council) · Python CLI. 두 AI의 의견 일치와 근거 확인을 구분하는 실험입니다. The demo shows how the tool separates agreement from verified evidence.
+- 픽포미와 다이스워드 · Pickforme and Diceword. 토스 미니앱의 광고 설정과 심사 피드백에 대응했습니다. I checked ad behaviour in test and release builds. Both codebases are private.
 
-[Small Steps public website repository](https://github.com/ken-do-it/small-steps-app) contains the HTML introduction and privacy pages, **not the Flutter application source**.
+## 개발 과정 · How I work
 
-## How I work with AI
+개인 프로젝트에서 ChatGPT, Claude, Codex가 코드 작성과 디버깅의 상당 부분을 도왔습니다. 저는 요구사항을 정하고 제안을 비교하며, 수정 전후의 동작을 직접 확인합니다. 예를 들어 작은 발자국에서 반복 항목이 중복으로 표시되는 상황을 보고하고, 수정된 Android 빌드에서 같은 증상이 사라졌는지 확인했습니다.
 
-I use ChatGPT, Claude and Codex for implementation assistance, debugging and exploring alternatives. AI generates a substantial part of the code; I do not present that as entirely hand-written work.
+ChatGPT, Claude and Codex helped write and debug substantial parts of my personal projects. I define the behaviour, compare options and check the result. In Small Steps, I reported duplicate recurring items and verified the fix on an Android device.
 
-My responsibility is to:
-- describe the intended behavior and constraints;
-- question suggestions when they conflict with the product's purpose;
-- reproduce issues with screenshots, examples and device feedback;
-- review the resulting behavior and follow up when a fix does not solve the original problem.
+## 배경 · Background
 
-For example, in Small Steps I questioned automatic calendar-to-goal conversion because flights and holidays are not necessarily growth tasks. In OzKoStage I requested a preview before merging a navigation change. These are the kinds of product decisions and feedback loops I can discuss in an interview.
-
-I am continuing to build my ability to read generated code, explain data flow and verify changes independently. I welcome code review and mentoring in a junior role.
-
-## Background
-
-- **Bachelor of Information Technology**, Victoria University, Australia · 2020–2022
-- **LikeLion Python bootcamp** · Aug 2025–Jan 2026
-- **Rocket team internship** · Feb–Mar 2026, one month
-- Previous hospitality experience in Australia, including team leadership · 2015–2024
-- Korean; English used during 12 years in Australia; conversational Chinese
-
-## Resume & portfolio
-
-- [Resume · 이력서](https://app.notion.com/p/3d518e57f67a819391e2d42720672145)
-- [Portfolio · 프로젝트별 역할과 의사결정](https://app.notion.com/p/3d518e57f67a8176963bf61dc09746c0)
-- Contact: **kenjustdoitkr@gmail.com**
-
-If a Notion page requires access, please contact me by email.
+- 2026.02–03 · 개발 인턴십 / One-month development internship
+- 2025.08–2026.01 · 멋쟁이사자처럼 Python 부트캠프 / LikeLion Python bootcamp
+- 2020–2022 · Bachelor of Information Technology, Victoria University, Australia
+- 2015–2024 · 호주 요리사 및 주방 팀 리더 / Cook and kitchen team leader in Australia
+- 한국어 · 호주 생활 12년 · 중국 생활 5년 / Korean, English used in Australia and conversational Chinese
