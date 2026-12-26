@@ -5,6 +5,8 @@ Django · FastAPI · PostgreSQL · React · TypeScript
 
 [Resume](https://kenjustdoit.com/en/#/resume) · [Portfolio](https://kenjustdoit.com/en/#/work) · [kenjustdoitkr@gmail.com](mailto:kenjustdoitkr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kijin-lee-281186148/) · [한국어](https://github.com/ken-do-it/ken-do-it/blob/main/README.ko.md)
 
+[Notion resume](https://kijinlee.notion.site/Kijin-Lee-Junior-Python-Backend-Developer-43f18e57f67a8189a6b2f2295c7f53ce) · [Notion portfolio](https://kijinlee.notion.site/Kijin-Lee-Python-Backend-Portfolio-43f18e57f67a8135a7a6c651b8fc266c)
+
 I worked on a Django review tool for legal news and reduced translation delays in a travel app that uses FastAPI. My time on stage in Sydney inspired me to start OzKoStage, a site I run for Korean performing arts in Australia.
 
 Based in Seoul and available immediately for remote or on-site work here. I’m open to relocating to Australia and require employer sponsorship to work there.

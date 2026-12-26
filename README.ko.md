@@ -5,6 +5,8 @@ Django · FastAPI · PostgreSQL · React · TypeScript
 
 [이력서](https://kenjustdoit.com/#/resume) · [포트폴리오](https://kenjustdoit.com/#/work) · [kenjustdoitkr@gmail.com](mailto:kenjustdoitkr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kijin-lee-281186148/) · [English](https://github.com/ken-do-it/ken-do-it/blob/main/README.md)
 
+[노션 이력서](https://kijinlee.notion.site/Python-43f18e57f67a81d88543f55af779fa35) · [노션 포트폴리오](https://kijinlee.notion.site/Python-43f18e57f67a8129ac73f5c8a8e1029c)
+
 인턴십에서 Django로 법률 뉴스 검토 목록을 개선했습니다. 팀 프로젝트에서는 FastAPI 번역 서비스와 연동한 여행 앱의 첫 번역 대기 시간을 줄였습니다. 시드니 한인극단에서 활동한 경험을 바탕으로 OzKoStage를 운영합니다.
 
 서울 거주 · 서울에서 즉시 근무 가능 · 재택 또는 출근 · 호주 이주 가능 · 호주 근무 시 고용주 스폰서십 필요
