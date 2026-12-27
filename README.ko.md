@@ -21,7 +21,7 @@ Django · FastAPI · PostgreSQL · React · TypeScript
 
 ### [TripKo](https://github.com/ken-do-it/final_repo_like_lion/blob/main/README.ko.md) · 6인 팀
 
-번역 요청을 언어별로 묶어 병렬 처리하고 원문이 바뀌면 캐시를 갱신했습니다.
+제목과 본문을 원문 언어별로 묶었습니다. 첫 일본어 목록 요청은 순차 처리 22.57초, 배치 처리 2.22초였습니다. [측정 기록 · PR #40](https://github.com/W-A-S-A-N-S/final_repo/pull/40)
 
 [번역 배치 처리](https://github.com/ken-do-it/final_repo_like_lion/blob/main/django_app/contents/services/translation_service.py#L377-L415) · [번역 캐시 무효화 · 87d091f](https://github.com/ken-do-it/final_repo_like_lion/commit/87d091fde5614dc6032d7f9137e27a279a209e75) · [배치 병렬 처리 · 821d374](https://github.com/ken-do-it/final_repo_like_lion/commit/821d374eebe445ab0429b71cd24559ac9cde2f82) · [프로젝트 사례](https://kenjustdoit.com/#/project/tripko)
 

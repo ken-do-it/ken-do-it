@@ -21,7 +21,7 @@ Added headline keyword matching when case names failed to match. Kept the latest
 
 ### [TripKo](https://github.com/ken-do-it/final_repo_like_lion) · Team of six
 
-Processed batches in parallel by language and invalidated cached translations after edits.
+I grouped titles and descriptions by source language. The first video list request in Japanese took 22.57 s with sequential calls and 2.22 s with batching. [Timings · PR #40](https://github.com/W-A-S-A-N-S/final_repo/pull/40)
 
 [Batch translation](https://github.com/ken-do-it/final_repo_like_lion/blob/main/django_app/contents/services/translation_service.py#L377-L415) · [Cache invalidation · 87d091f](https://github.com/ken-do-it/final_repo_like_lion/commit/87d091fde5614dc6032d7f9137e27a279a209e75) · [Parallel batches · 821d374](https://github.com/ken-do-it/final_repo_like_lion/commit/821d374eebe445ab0429b71cd24559ac9cde2f82) · [Case study](https://kenjustdoit.com/en/#/project/tripko)
 
